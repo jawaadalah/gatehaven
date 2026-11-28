@@ -1,0 +1,1 @@
+{"mcpServers":{"gatehaven":{"args":["/path/to/gatehaven/gatehaven.py","serve"],"command":"python3"}}}
